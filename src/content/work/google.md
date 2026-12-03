@@ -6,6 +6,6 @@ dateEnd: "06/30/2024"
 type: "work"
 location: "Bangalore, India"
 achievements: [
-  "Built Pledge on the Groww web app",
+  "Built basket orders, reports and Pledge on the Groww web app",
 ]
 ---
