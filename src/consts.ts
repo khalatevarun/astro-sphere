@@ -3,7 +3,7 @@ import type { Site, Page, Links, Socials } from "@types"
 // Global
 export const SITE: Site = {
   TITLE: "Varun Khalate",
-  DESCRIPTION: "Varun Khalate is a frontend-leaning full-stack engineer at PayPal, previously Groww (YC W18). Case studies, projects, open source and writing.",
+  DESCRIPTION: "Varun Khalate is a Software Engineer at PayPal, previously Groww (YC W18). Case studies, projects, open source and writing.",
   AUTHOR: "Varun Khalate",
 }
 
