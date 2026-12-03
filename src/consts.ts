@@ -3,13 +3,13 @@ import type { Site, Page, Links, Socials } from "@types"
 // Global
 export const SITE: Site = {
   TITLE: "Varun Khalate",
-  DESCRIPTION: "Welcome to Varun Khalate's digital garden.",
+  DESCRIPTION: "Varun Khalate is a frontend-leaning full-stack engineer at PayPal, previously Groww (YC W18). Case studies, projects, open source and writing.",
   AUTHOR: "Varun Khalate",
 }
 
 // Work Page
 export const WORK: Page = {
-  TITLE: "Profressional Experience & Education",
+  TITLE: "Professional Experience & Education",
   DESCRIPTION: "Places I have worked.",
 }
 
@@ -88,8 +88,8 @@ export const SOCIALS: Socials = [
   { 
     NAME: "Email",
     ICON: "email", 
-    TEXT: "khalatevarun@gmail.com",
-    HREF: "mailto:khalatevarun@gmail.com",
+    TEXT: "varunk.career@gmail.com",
+    HREF: "mailto:varunk.career@gmail.com",
   },
   { 
     NAME: "Github",
